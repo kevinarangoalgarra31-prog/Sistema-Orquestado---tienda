@@ -1,0 +1,17 @@
+{
+    "tipo": "contabilidad",
+    "datosJson": {
+        "id_factura": "F2-200",
+        "proveedor": "manolo",
+        "fecha": "2222-22-22",
+        "productos": [
+            {
+                "id": 1,
+                "producto": "Monitor",
+                "cantidad": 10,
+                "precio": 250.0
+            }
+        ]
+    },
+    "estado": "factura aprobada"
+}

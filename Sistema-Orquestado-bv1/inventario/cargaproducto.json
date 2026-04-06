@@ -1,0 +1,20 @@
+{
+    "tipo": "cargar productos",
+    "datosJson": {
+        "productos": [
+            {
+                "id": 1,
+                "producto": "teclado",
+                "cantidad": 2,
+                "precio": 50.0
+            },
+            {
+                "id": 2,
+                "producto": "mouse",
+                "cantidad": 1,
+                "precio": 30.0
+            }
+        ]
+    },
+    "estado": "pendiente"
+}

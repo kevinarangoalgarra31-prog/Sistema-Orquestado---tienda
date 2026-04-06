@@ -1,0 +1,30 @@
+{
+    "tipoSolicitud": "descuento",
+    "datosJson": {
+        "nombre": "kevin",
+        "documento": "123456789",
+        "fecha": "2023-01-01",
+        "productos": [
+            {
+                "id": 1,
+                "producto": "teclado",
+                "cantidad": 2,
+                "precio": 50
+            },
+            {
+                "id": 2,
+                "producto": "mouse",
+                "cantidad": 1,
+                "precio": 30
+            },
+            {
+                "id": 3,
+                "producto": "monitor",
+                "cantidad": 1,
+                "precio": 400
+            }
+        ]
+    },
+    "estado": "pendiente"
+}
+

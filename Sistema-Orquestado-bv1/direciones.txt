@@ -1,0 +1,11 @@
+
+Conexion del Middleware
+    Middleware: 127.0.0.1:10000
+
+Conexiones del Middleware:
+    compras-ventas: 127.0.0.1:10001
+    inventario: 127.0.0.1:10002
+    contabilidad: 127.0.0.1:10003
+
+Conexion Transporte
+    Transporte: 127.0.0.1:10004
